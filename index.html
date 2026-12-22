@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="EziSALE - Phần mềm quản lý bán hàng và điểm bán lẻ (POS) thông minh, tinh gọn và tốc độ cao." />
+    <meta name="theme-color" content="#1F4FE0" />
+    <link rel="manifest" href="/manifest.json?v=2" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg?v=2" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/logo-32.png?v=2" />
+    <link rel="icon" type="image/png" sizes="48x48" href="/logo-48.png?v=2" />
+    <link rel="icon" type="image/png" sizes="192x192" href="/logo-192.png?v=2" />
+    <link rel="icon" type="image/png" sizes="512x512" href="/logo-512.png?v=2" />
+    <link rel="shortcut icon" href="/EziSALE_icon.ico?v=2" />
+    <link rel="icon" type="image/x-icon" href="/EziSALE_icon.ico?v=2" />
+    <link rel="apple-touch-icon" href="/logo-192.png?v=2" />
+    <title>EziSALE POS - Quản lý bán hàng thông minh</title>
+    <!-- Font Lexend - Hien dai, thoang mat, toi uu tieng Viet & so lieu tai chinh POS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  </head>
+  <body>
+    <div id="root">
+      <div id="ezisale-preloader" style="min-height: 100vh; height: 100%; display: flex; align-items: center; justify-content: center; background-color: #F2F2F7; font-family: 'Lexend', -apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif; -webkit-font-smoothing: antialiased;">
+        <div style="background: rgba(255, 255, 255, 0.95); border: 1px solid rgba(0, 0, 0, 0.06); border-radius: 24px; padding: 28px 32px; box-shadow: 0 12px 40px -8px rgba(0, 0, 0, 0.08), 0 2px 6px rgba(0, 0, 0, 0.02); display: flex; flex-direction: column; align-items: center; gap: 10px; min-width: 260px; max-width: 320px; text-align: center;">
+          <div style="width: 44px; height: 44px; border-radius: 13px; box-shadow: 0 4px 12px rgba(31, 79, 224, 0.16); overflow: hidden; display: flex; align-items: center; justify-content: center;">
+            <svg viewBox="0 0 512 512" width="100%" height="100%" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="20" y="20" width="472" height="472" rx="112" ry="112" fill="#FFFFFF" />
+              <rect x="21" y="21" width="470" height="470" rx="111" ry="111" fill="none" stroke="rgba(15,27,61,0.08)" stroke-width="2" />
+              <g transform="matrix(0.82 0 0 0.82 46 54)">
+                <path d="M 244 65 C 251 58 261 58 268 65 L 431 213 C 436 218 438 223 438 230 L 438 416 C 438 438 420 456 398 456 L 114 456 C 92 456 74 438 74 416 L 74 230 C 74 223 76 218 81 213 Z" fill="#1F4FE0" />
+                <circle cx="256" cy="150" r="23" fill="#FFFFFF" />
+                <rect x="120" y="236" width="127" height="42" rx="10" ry="10" fill="#FFFFFF" />
+                <rect x="265" y="236" width="127" height="42" rx="10" ry="10" fill="#FFFFFF" />
+                <rect x="120" y="296" width="55" height="42" rx="10" ry="10" fill="#FFFFFF" />
+                <rect x="193" y="296" width="126" height="42" rx="10" ry="10" fill="#FFFFFF" />
+                <rect x="337" y="296" width="55" height="42" rx="10" ry="10" fill="#FFFFFF" />
+                <rect x="120" y="356" width="127" height="42" rx="10" ry="10" fill="#FFFFFF" />
+                <rect x="265" y="356" width="127" height="42" rx="10" ry="10" fill="#FF9F1C" />
+              </g>
+            </svg>
+          </div>
+          <div style="display: flex; align-items: center; justify-content: center; width: 32px; height: 32px; margin-top: 2px;">
+            <svg style="animation: ezisale-spin 0.9s linear infinite; width: 32px; height: 32px; color: #007AFF;" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="16" cy="16" r="13" stroke="currentColor" stroke-width="3" stroke-opacity="0.15" />
+              <path d="M16 3 A 13 13 0 0 1 29 16" stroke="currentColor" stroke-width="3" stroke-linecap="round" />
+            </svg>
+          </div>
+          <div style="display: flex; flex-direction: column; gap: 4px;">
+            <span style="font-size: 14.5px; font-weight: 600; color: #1C1C1E; letter-spacing: -0.01em;">Đang tải trang...</span>
+            <span style="font-size: 12px; color: #8E8E93; font-weight: normal;">Hệ thống bán hàng EziSALE POS</span>
+          </div>
+        </div>
+      </div>
+      <style>
+        @keyframes ezisale-spin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+      </style>
+    </div>
+    <noscript>
+      <div style="padding:24px;text-align:center;font-family:sans-serif;color:#1C1C1E;">
+        EziSALE POS cần bật JavaScript để hoạt động. Vui lòng bật JavaScript trong trình duyệt và tải lại trang.
+      </div>
+    </noscript>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

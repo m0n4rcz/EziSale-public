@@ -1,0 +1,51 @@
+{
+  "short_name": "EziSALE",
+  "name": "EziSALE - Hệ thống POS & Quản lý bán hàng",
+  "description": "Phần mềm quản lý bán hàng và điểm bán lẻ (POS) thông minh, tinh gọn và tốc độ cao.",
+  "icons": [
+    {
+      "src": "/logo-24.png?v=2",
+      "type": "image/png",
+      "sizes": "24x24"
+    },
+    {
+      "src": "/logo-32.png?v=2",
+      "type": "image/png",
+      "sizes": "32x32"
+    },
+    {
+      "src": "/logo-48.png?v=2",
+      "type": "image/png",
+      "sizes": "48x48"
+    },
+    {
+      "src": "/logo-64.png?v=2",
+      "type": "image/png",
+      "sizes": "64x64"
+    },
+    {
+      "src": "/logo-128.png?v=2",
+      "type": "image/png",
+      "sizes": "128x128"
+    },
+    {
+      "src": "/logo-192.png?v=2",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "/logo-256.png?v=2",
+      "type": "image/png",
+      "sizes": "256x256"
+    },
+    {
+      "src": "/logo-512.png?v=2",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": "/",
+  "background_color": "#ffffff",
+  "theme_color": "#1F4FE0",
+  "display": "standalone"
+}

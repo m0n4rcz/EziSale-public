@@ -1,0 +1,472 @@
+{
+  "version": 1,
+  "savedAt": "2026-12-22T22:17:01.910Z",
+  "revision": 1,
+  "customers": [
+    {
+      "id": "guest-new",
+      "code": "KH_MOI",
+      "name": "Khách lẻ",
+      "debt": 0,
+      "creator": "System",
+      "createdAt": "2026-04-24T09:00:00.000Z",
+      "credit": 0,
+      "netBalance": 0
+    }
+  ],
+  "products": [],
+  "suppliers": [
+    {
+      "id": "sup-000008",
+      "code": "NCC008",
+      "name": "Xưởng Phụ Kiện Sắt Thép & Sơn Chống Rỉ An Phát",
+      "phone": "028 3765 9999",
+      "email": "satthepanphat@gmail.com",
+      "address": "Ấp 3, Xã Vĩnh Lộc A, Huyện Bình Chánh, TP. Hồ Chí Minh",
+      "note": "Ngừng giao dịch chuyển sang đơn vị mới từ T9/2026",
+      "companyName": "Hộ Kinh Doanh Xưởng Cơ Khí An Phát",
+      "taxCode": "8023456711",
+      "active": false,
+      "debt": 0,
+      "createdAt": "23/10/2026",
+      "totalPurchases": 0
+    },
+    {
+      "id": "sup-000007",
+      "code": "NCC007",
+      "name": "Doanh Nghiệp Gạch Men Đá Mờ Nhập Khẩu Ceramic Art",
+      "phone": "0918 223 344",
+      "email": "ceramic.art@interior.com",
+      "address": "455 Lý Thường Kiệt, Phường 8, Quận Tân Bình, TP. Hồ Chí Minh",
+      "note": "Gạch 5050 MH, 6060 đen trơn, gạch thẻ trang trí cao cấp",
+      "companyName": "Công ty Cổ Phần Xuất Nhập Khẩu Ceramic Art",
+      "taxCode": "0316543210",
+      "active": true,
+      "debt": 0,
+      "createdAt": "23/10/2026",
+      "totalPurchases": 0
+    },
+    {
+      "id": "sup-000006",
+      "code": "NCC006",
+      "name": "Công ty TNHH Điện Máy & Quạt Trần Panasonic - Điện Quang",
+      "phone": "028 3822 9900",
+      "email": "cskh@panasonic-lighting.vn",
+      "address": "121 Pasteur, Phường Võ Thị Sáu, Quận 3, TP. Hồ Chí Minh",
+      "note": "Quạt trần 3 cánh, 5 cánh, quạt hút thông gió, đèn LED trần",
+      "companyName": "Công ty TNHH Thiết Bị Điện & Chiếu Sáng Đại Thành",
+      "taxCode": "0309988771",
+      "active": true,
+      "debt": 23000000,
+      "createdAt": "23/10/2026",
+      "totalPurchases": 11520000
+    },
+    {
+      "id": "sup-000005",
+      "code": "NCC005",
+      "name": "Công ty TNHH Ống Nước & Phụ Kiện Nhựa Minh Hùng",
+      "phone": "028 3960 1122",
+      "email": "sales@minhhungplastic.com",
+      "address": "Lô C5-6 Cụm Công nghiệp Nhựa Đức Hòa Hạ, Long An",
+      "note": "Ống PVC, co 8P, T cầu, lơ, van khóa nước các loại phi 21-114",
+      "companyName": "Công ty TNHH Nhựa Minh Hùng",
+      "taxCode": "1100789456",
+      "active": true,
+      "debt": 5800000,
+      "createdAt": "23/10/2026",
+      "totalPurchases": 0
+    },
+    {
+      "id": "sup-000004",
+      "code": "NCC004",
+      "name": "Nhà Máy Ngói Màu Nippon Gold & Đồng Tâm",
+      "phone": "0274 382 1234",
+      "email": "contact@nippon-roof.vn",
+      "address": "Đường số 3, KCN Sóng Thần 1, Dĩ An, Bình Dương",
+      "note": "Ngói màu Nippon NC, ngói nóc, ngói rìa, phụ kiện ngói chống thấm",
+      "companyName": "Công ty Cổ Phần Sản Xuất Vật Liệu Mái Nippon Gold",
+      "taxCode": "3701234567",
+      "active": true,
+      "debt": 0,
+      "createdAt": "23/10/2026",
+      "totalPurchases": 24750000
+    },
+    {
+      "id": "sup-000003",
+      "code": "NCC003",
+      "name": "Tổng Kho Thiết Bị Vệ Sinh & Sen Vòi Inox Hoàng Gia",
+      "phone": "0903 889 776",
+      "email": "vattunha.hoanggia@gmail.com",
+      "address": "158/4 Tô Hiến Thành, Phường 15, Quận 10, TP. Hồ Chí Minh",
+      "note": "V inox 1.5P, chậu rửa chén, vòi lavabo lạnh, sen tắm, móc áo inox 304",
+      "companyName": "Công ty TNHH Thương Mại Xây Dựng Hoàng Gia Phát",
+      "taxCode": "0312456781",
+      "active": true,
+      "debt": 15860000,
+      "createdAt": "23/10/2026",
+      "totalPurchases": 15050000
+    },
+    {
+      "id": "sup-000002",
+      "code": "NCC002",
+      "name": "Công ty Cổ Phần Nhựa Quốc Tế Sơn Hà",
+      "phone": "028 3754 8888",
+      "email": "kinhdoanh@sonha.com.vn",
+      "address": "Số 292 Kinh Dương Vương, P. An Lạc, Q. Bình Tân, TP. HCM",
+      "note": "Bồn nước inox, bồn nhựa SH 1000L, 2000L, máy nước nóng năng lượng mặt trời",
+      "companyName": "Công ty Cổ Phần Quốc Tế Sơn Hà - CN Miền Nam",
+      "taxCode": "0101567890",
+      "active": true,
+      "debt": 23040000,
+      "createdAt": "23/10/2026",
+      "totalPurchases": 19800000
+    },
+    {
+      "id": "sup-000001",
+      "code": "NCC001",
+      "name": "Công ty TNHH Gạch Men & Gốm Sứ Thăng Long",
+      "phone": "028 3876 5432",
+      "email": "thanglong.ceramics@griston.vn",
+      "address": "Lô B2, KCN Vĩnh Lộc, Bình Chánh, TP. Hồ Chí Minh",
+      "note": "Chuyên cung cấp gạch ốp lát 40x80, 60x60, 80x80 và gốm sứ CERAMICS GRISTON",
+      "companyName": "Công ty TNHH Gạch Men & Gốm Sứ Thăng Long",
+      "taxCode": "0305678912",
+      "active": true,
+      "debt": 29550000,
+      "createdAt": "23/10/2026",
+      "totalPurchases": 35800000
+    }
+  ],
+  "returnableInvoices": [],
+  "completedSalesInvoices": [],
+  "purchaseReturnOrders": [
+    {
+      "id": "prn-000003",
+      "code": "THN000003",
+      "status": "completed",
+      "supplierId": "sup-000003",
+      "supplierName": "Tổng Kho Thiết Bị Vệ Sinh & Sen Vòi Inox Hoàng Gia",
+      "createdAt": "2026-10-22T18:33:50.476Z",
+      "completedAt": "2026-10-22T18:33:50.665Z",
+      "paymentMethod": "cash",
+      "total": 540000,
+      "items": [
+        {
+          "id": "line-3",
+          "code": "SP000190",
+          "name": "VOI LA BÔ LANH",
+          "unit": "cái",
+          "quantity": 3,
+          "price": 180000,
+          "total": 540000,
+          "productId": "prod-190"
+        }
+      ],
+      "supplier": {
+        "id": "sup-000003",
+        "code": "NCC003",
+        "name": "Tổng Kho Thiết Bị Vệ Sinh & Sen Vòi Inox Hoàng Gia",
+        "phone": "0903 889 776",
+        "email": "vattunha.hoanggia@gmail.com",
+        "address": "158/4 Tô Hiến Thành, Phường 15, Quận 10, TP. Hồ Chí Minh",
+        "note": "V inox 1.5P, chậu rửa chén, vòi lavabo lạnh, sen tắm, móc áo inox 304",
+        "companyName": "Công ty TNHH Thương Mại Xây Dựng Hoàng Gia Phát",
+        "taxCode": "0312456781",
+        "active": true,
+        "debt": 15860000,
+        "createdAt": "23/10/2026",
+        "totalPurchases": 15050000
+      }
+    },
+    {
+      "id": "prn-000002",
+      "code": "THN000002",
+      "status": "completed",
+      "supplierId": "sup-000002",
+      "supplierName": "Công ty Cổ Phần Nhựa Quốc Tế Sơn Hà",
+      "createdAt": "2026-10-22T18:33:50.186Z",
+      "completedAt": "2026-10-22T18:33:50.380Z",
+      "paymentMethod": "bank",
+      "total": 960000,
+      "items": [
+        {
+          "id": "line-2",
+          "code": "SP000194",
+          "name": "MANG RƯA CHEN",
+          "unit": "cái",
+          "quantity": 2,
+          "price": 480000,
+          "total": 960000,
+          "productId": "prod-194"
+        }
+      ],
+      "supplier": {
+        "id": "sup-000002",
+        "code": "NCC002",
+        "name": "Công ty Cổ Phần Nhựa Quốc Tế Sơn Hà",
+        "phone": "028 3754 8888",
+        "email": "kinhdoanh@sonha.com.vn",
+        "address": "Số 292 Kinh Dương Vương, P. An Lạc, Q. Bình Tân, TP. HCM",
+        "note": "Bồn nước inox, bồn nhựa SH 1000L, 2000L, máy nước nóng năng lượng mặt trời",
+        "companyName": "Công ty Cổ Phần Quốc Tế Sơn Hà - CN Miền Nam",
+        "taxCode": "0101567890",
+        "active": true,
+        "debt": 23040000,
+        "createdAt": "23/10/2026",
+        "totalPurchases": 19800000
+      }
+    },
+    {
+      "id": "prn-000001",
+      "code": "THN000001",
+      "status": "completed",
+      "supplierId": "sup-000001",
+      "supplierName": "Công ty TNHH Gạch Men & Gốm Sứ Thăng Long",
+      "createdAt": "2026-10-22T18:33:49.898Z",
+      "completedAt": "2026-10-22T18:33:50.090Z",
+      "paymentMethod": "cash",
+      "total": 1450000,
+      "items": [
+        {
+          "id": "line-1",
+          "code": "SP000200",
+          "name": "4080 TRẮNG TL",
+          "unit": "M",
+          "quantity": 10,
+          "price": 145000,
+          "total": 1450000,
+          "productId": "prod-200"
+        }
+      ],
+      "supplier": {
+        "id": "sup-000001",
+        "code": "NCC001",
+        "name": "Công ty TNHH Gạch Men & Gốm Sứ Thăng Long",
+        "phone": "028 3876 5432",
+        "email": "thanglong.ceramics@griston.vn",
+        "address": "Lô B2, KCN Vĩnh Lộc, Bình Chánh, TP. Hồ Chí Minh",
+        "note": "Chuyên cung cấp gạch ốp lát 40x80, 60x60, 80x80 và gốm sứ CERAMICS GRISTON",
+        "companyName": "Công ty TNHH Gạch Men & Gốm Sứ Thăng Long",
+        "taxCode": "0305678912",
+        "active": true,
+        "debt": 29550000,
+        "createdAt": "23/10/2026",
+        "totalPurchases": 35800000
+      }
+    }
+  ],
+  "documents": [
+    {
+      "id": "draft-1",
+      "code": "",
+      "kind": "sales",
+      "status": "draft",
+      "customer": {
+        "id": "guest-new",
+        "code": "KH_MOI",
+        "name": "Khách lẻ",
+        "debt": 0,
+        "creator": "System",
+        "createdAt": "2026-04-24T09:00:00.000Z",
+        "credit": 0,
+        "netBalance": 0
+      },
+      "items": [],
+      "discount": 0,
+      "fee": 0,
+      "paymentMethod": "cash",
+      "paidAmount": 0,
+      "createdAt": "2026-04-24T09:00:00.000Z",
+      "version": 1
+    }
+  ],
+  "purchaseDocuments": [
+    {
+      "id": "pn-000006",
+      "code": "PN000006",
+      "kind": "purchase",
+      "status": "completed",
+      "supplier": {
+        "id": "sup-000006",
+        "code": "NCC006",
+        "name": "Công ty TNHH Điện Máy & Quạt Trần Panasonic - Điện Quang",
+        "phone": "028 3822 9900",
+        "email": "cskh@panasonic-lighting.vn",
+        "address": "121 Pasteur, Phường Võ Thị Sáu, Quận 3, TP. Hồ Chí Minh",
+        "note": "Quạt trần 3 cánh, 5 cánh, quạt hút thông gió, đèn LED trần",
+        "companyName": "Công ty TNHH Thiết Bị Điện & Chiếu Sáng Đại Thành",
+        "taxCode": "0309988771",
+        "active": true,
+        "debt": 23000000,
+        "createdAt": "23/10/2026",
+        "totalPurchases": 11520000
+      },
+      "items": [],
+      "createdAt": "2026-10-22T18:33:49.606Z",
+      "completedAt": "2026-10-22T18:33:49.703Z"
+    },
+    {
+      "id": "pn-000005",
+      "code": "PN000005",
+      "kind": "purchase",
+      "status": "completed",
+      "supplier": {
+        "id": "sup-000004",
+        "code": "NCC004",
+        "name": "Nhà Máy Ngói Màu Nippon Gold & Đồng Tâm",
+        "phone": "0274 382 1234",
+        "email": "contact@nippon-roof.vn",
+        "address": "Đường số 3, KCN Sóng Thần 1, Dĩ An, Bình Dương",
+        "note": "Ngói màu Nippon NC, ngói nóc, ngói rìa, phụ kiện ngói chống thấm",
+        "companyName": "Công ty Cổ Phần Sản Xuất Vật Liệu Mái Nippon Gold",
+        "taxCode": "3701234567",
+        "active": true,
+        "debt": 0,
+        "createdAt": "23/10/2026",
+        "totalPurchases": 24750000
+      },
+      "items": [],
+      "createdAt": "2026-10-22T18:33:49.418Z",
+      "completedAt": "2026-10-22T18:33:49.511Z"
+    },
+    {
+      "id": "pn-000004",
+      "code": "PN000004",
+      "kind": "purchase",
+      "status": "completed",
+      "supplier": {
+        "id": "sup-000003",
+        "code": "NCC003",
+        "name": "Tổng Kho Thiết Bị Vệ Sinh & Sen Vòi Inox Hoàng Gia",
+        "phone": "0903 889 776",
+        "email": "vattunha.hoanggia@gmail.com",
+        "address": "158/4 Tô Hiến Thành, Phường 15, Quận 10, TP. Hồ Chí Minh",
+        "note": "V inox 1.5P, chậu rửa chén, vòi lavabo lạnh, sen tắm, móc áo inox 304",
+        "companyName": "Công ty TNHH Thương Mại Xây Dựng Hoàng Gia Phát",
+        "taxCode": "0312456781",
+        "active": true,
+        "debt": 15860000,
+        "createdAt": "23/10/2026",
+        "totalPurchases": 15050000
+      },
+      "items": [],
+      "createdAt": "2026-10-22T18:33:49.224Z",
+      "completedAt": "2026-10-22T18:33:49.322Z"
+    },
+    {
+      "id": "pn-000003",
+      "code": "PN000003",
+      "kind": "purchase",
+      "status": "completed",
+      "supplier": {
+        "id": "sup-000002",
+        "code": "NCC002",
+        "name": "Công ty Cổ Phần Nhựa Quốc Tế Sơn Hà",
+        "phone": "028 3754 8888",
+        "email": "kinhdoanh@sonha.com.vn",
+        "address": "Số 292 Kinh Dương Vương, P. An Lạc, Q. Bình Tân, TP. HCM",
+        "note": "Bồn nước inox, bồn nhựa SH 1000L, 2000L, máy nước nóng năng lượng mặt trời",
+        "companyName": "Công ty Cổ Phần Quốc Tế Sơn Hà - CN Miền Nam",
+        "taxCode": "0101567890",
+        "active": true,
+        "debt": 23040000,
+        "createdAt": "23/10/2026",
+        "totalPurchases": 19800000
+      },
+      "items": [],
+      "createdAt": "2026-10-22T18:33:49.019Z",
+      "completedAt": "2026-10-22T18:33:49.123Z"
+    },
+    {
+      "id": "pn-000002",
+      "code": "PN000002",
+      "kind": "purchase",
+      "status": "completed",
+      "supplier": {
+        "id": "sup-000001",
+        "code": "NCC001",
+        "name": "Công ty TNHH Gạch Men & Gốm Sứ Thăng Long",
+        "phone": "028 3876 5432",
+        "email": "thanglong.ceramics@griston.vn",
+        "address": "Lô B2, KCN Vĩnh Lộc, Bình Chánh, TP. Hồ Chí Minh",
+        "note": "Chuyên cung cấp gạch ốp lát 40x80, 60x60, 80x80 và gốm sứ CERAMICS GRISTON",
+        "companyName": "Công ty TNHH Gạch Men & Gốm Sứ Thăng Long",
+        "taxCode": "0305678912",
+        "active": true,
+        "debt": 29550000,
+        "createdAt": "23/10/2026",
+        "totalPurchases": 35800000
+      },
+      "items": [],
+      "createdAt": "2026-10-22T18:33:48.831Z",
+      "completedAt": "2026-10-22T18:33:48.926Z"
+    }
+  ],
+  "customerDebtEntries": [],
+  "supplierDebtEntries": [],
+  "cashbookEntries": [],
+  "cashbookSequence": 0,
+  "cancelledCustomerPayments": [],
+  "paymentAuditLogs": [],
+  "businessOrders": [],
+  "staff": [
+    {
+      "id": "staff-001",
+      "code": "admin_cs01",
+      "name": "Quản trị viên",
+      "phone": "0901000101",
+      "department": "Quản lý",
+      "status": "active",
+      "role": "admin",
+      "password": "scrypt:e9c4f18350716eadbe772fa173e02250:da57db3e6a85fe5b44e09f7e0211ab5eb51d7b98d3687027c1ca505b212a6ef5fa020af571964f284d96993fb1e0164581544a81bed6591bfbb8fcc1e3fb3035",
+      "pin": "scrypt:58f4565ac1f3a20935f34d4c9b144f88:20febd30450c05d790220cf0a92f2c5aeba79e5ecc76f54ab2eb9cd6447edfc7c3189c1f2caf363fcc9274e1788813cc18154c65a68a071a8ee126dc8fddc5df",
+      "createdAt": "2026-04-24T08:00:00.000Z"
+    },
+    {
+      "id": "staff-002",
+      "code": "cashier_cs01",
+      "name": "Thu ngân",
+      "phone": "0901234567",
+      "department": "Bán hàng",
+      "status": "active",
+      "role": "cashier",
+      "password": "scrypt:f3aa55cfb629192f7a9031a39754599b:9502e7321468d607f401ba772a79e77be0b7d38981f2f4cf06105020e63cfa95f2f3d568ddde595bb2be8271a7cda2e784f323e9a726b37bb753c438308a5caa",
+      "pin": "scrypt:c257735716decd66290b7bbb22ea3072:eee35731604a2618337eabcdf8839b8666d1a4c1a1849c14f8d4177b057ed974e288dde5993f2b15a2267b9c48415454af9826e1782afa82281572f3f2be87ff",
+      "createdAt": "2026-04-24T08:05:00.000Z"
+    },
+    {
+      "id": "staff-003",
+      "code": "NV003",
+      "name": "Thủ kho",
+      "phone": "0901234568",
+      "department": "Kho",
+      "status": "active",
+      "role": "warehouse_manager",
+      "pin": "scrypt:bf80caf15ea1af2e0034cca4280195d2:18acf07de981428f7f598f6ef6cdcbe7740cce2d9d86aea0e28a00b820370a85ace9ba8f486aa13254552c3a8fabeae2cc4f9adc2484a6bdd643f9497726e801",
+      "createdAt": "2026-04-24T08:10:00.000Z"
+    }
+  ],
+  "ownerTokenVersion": 1,
+  "warehouses": [
+    {
+      "code": "KHO_CHUNG",
+      "name": "Kho chung",
+      "active": true,
+      "isDefault": true
+    }
+  ],
+  "settings": {
+    "allowNegativeStock": true,
+    "requirePinForPos": true
+  },
+  "notifications": [],
+  "inventoryChecks": [],
+  "inventorySnapshots": [],
+  "inventoryMovements": [],
+  "sequence": 3,
+  "purchaseSequence": 152,
+  "customerSequence": 1,
+  "productSequence": 0,
+  "paymentSequence": 0,
+  "supplierSequence": 8
+}
